@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: process.env.VITE_BASE || '/electronica-flipbook/',
+  base: process.env.VITE_BASE || '/Libros/',
 });
